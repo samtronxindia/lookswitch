@@ -97,3 +97,7 @@ The themes and extensions stay. Remove extensions in the Extensions app, and the
 Themes by vinceliuice (WhiteSur, Fluent). Extensions by their authors on extensions.gnome.org: Dash to Panel, ArcMenu, Dash to Dock, Logo Menu, Just Perfection, Blur my Shell, Desktop Icons NG, AppIndicator, User Themes.
 
 This is an independent project. It is not connected to Microsoft, Apple, GNOME or Fedora.
+
+## License
+
+MIT, see [LICENSE](LICENSE). The themes and extensions that setup downloads have their own licenses.
